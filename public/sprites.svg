@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+  <defs>
+    <!-- ===== Suit icon: Bats ===== -->
+    <symbol id="suit-bats" viewBox="0 0 100 100">
+      <path d="M50 38 C44 28 30 20 14 24 C22 30 26 36 28 42 C16 40 4 46 2 56 C14 52 22 54 28 58 C20 62 14 70 14 80 C24 74 32 68 38 60 C42 66 46 70 50 72 C54 70 58 66 62 60 C68 68 76 74 86 80 C86 70 80 62 72 58 C78 54 86 52 98 56 C96 46 84 40 72 42 C74 36 78 30 86 24 C70 20 56 28 50 38 Z" fill="currentColor"/>
+      <circle cx="44" cy="44" r="2.2" fill="#1a0a0e"/>
+      <circle cx="56" cy="44" r="2.2" fill="#1a0a0e"/>
+    </symbol>
+
+    <!-- ===== Suit icon: Fangs (blood drop with fangs) ===== -->
+    <symbol id="suit-fangs" viewBox="0 0 100 100">
+      <path d="M50 12 C50 12 26 46 26 64 C26 81 37 92 50 92 C63 92 74 81 74 64 C74 46 50 12 50 12 Z" fill="currentColor"/>
+      <path d="M40 58 L44 76 L48 58 Z" fill="#1a0a0e" opacity="0.85"/>
+      <path d="M52 58 L56 76 L60 58 Z" fill="#1a0a0e" opacity="0.85"/>
+    </symbol>
+
+    <!-- ===== Suit icon: Roses ===== -->
+    <symbol id="suit-roses" viewBox="0 0 100 100">
+      <path d="M50 86 C50 86 48 60 48 50" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M48 64 C40 64 34 70 32 76" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <circle cx="50" cy="34" r="20" fill="currentColor" opacity="0.25"/>
+      <circle cx="50" cy="34" r="15" fill="currentColor" opacity="0.45"/>
+      <circle cx="50" cy="34" r="10" fill="currentColor" opacity="0.7"/>
+      <circle cx="50" cy="34" r="5" fill="currentColor"/>
+    </symbol>
+
+    <!-- ===== Suit icon: Mist ===== -->
+    <symbol id="suit-mist" viewBox="0 0 100 100">
+      <path d="M16 38 C16 30 24 24 32 26 C36 18 48 16 54 22 C62 18 74 24 74 34 C82 34 88 40 88 48 C88 56 82 62 74 62 L22 62 C14 62 8 56 8 48 C8 42 11 38 16 38 Z" fill="currentColor" opacity="0.55"/>
+      <path d="M24 72 L76 72" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+      <path d="M30 82 L70 82" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+    </symbol>
+
+    <!-- ===== Human token (alive villager) ===== -->
+    <symbol id="token-human" viewBox="0 0 40 40">
+      <circle cx="20" cy="13" r="7" fill="#e8e0d0"/>
+      <path d="M8 36 C8 25 13 20 20 20 C27 20 32 25 32 36 Z" fill="#e8e0d0"/>
+    </symbol>
+
+    <!-- ===== Vampire token (infected) ===== -->
+    <symbol id="token-vampire" viewBox="0 0 40 40">
+      <path d="M20 4 C12 4 6 11 6 19 C6 27 12 32 14 35 L17 28 L20 35 L23 28 L26 35 C28 32 34 27 34 19 C34 11 28 4 20 4 Z" fill="#e0334a"/>
+      <path d="M14 17 L17 24 L20 17 L23 24 L26 17" stroke="#1a0a0e" stroke-width="1.2" fill="none" opacity="0.5"/>
+      <circle cx="15" cy="15" r="1.6" fill="#1a0a0e"/>
+      <circle cx="25" cy="15" r="1.6" fill="#1a0a0e"/>
+    </symbol>
+
+    <!-- ===== Card back crest ===== -->
+    <symbol id="card-back-crest" viewBox="0 0 100 140">
+      <rect x="4" y="4" width="92" height="132" rx="6" fill="none" stroke="#c9a35a" stroke-width="1.5" opacity="0.7"/>
+      <rect x="10" y="10" width="80" height="120" rx="4" fill="none" stroke="#c9a35a" stroke-width="0.75" opacity="0.5"/>
+      <use href="#suit-bats" x="30" y="50" width="40" height="40" fill="#c9a35a" opacity="0.65"/>
+      <circle cx="50" cy="70" r="34" fill="none" stroke="#c9a35a" stroke-width="0.6" opacity="0.35"/>
+    </symbol>
+  </defs>
+</svg>
